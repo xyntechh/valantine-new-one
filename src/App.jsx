@@ -6,7 +6,7 @@ import CelebrationPage from "./CelebrationPage";
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState(1);
-  const [crushName, setCrushName] = useState("babe"); 
+  const [crushName, setCrushName] = useState("Damini"); 
 
 
   
